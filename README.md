@@ -57,7 +57,7 @@ Bộ cài đặt **Việt hóa tiếng Việt** cho tựa game **KAMITSUBAKI CIT
 ## Cập nhật bản Việt hóa mới
 
 Khi có bản dịch sửa lỗi hoặc cập nhật mới:
-1. Mở lại đúng file **`Kamitsubaki_VietHoa_Setup.exe`** cũ (không cần tải lại bộ cài).
+1. Mở lại **`Kamitsubaki_VietHoa_Setup.exe`** *(lưu ý: nếu đang dùng bản `v1.0.1` trở về trước, hãy tải lại file `.exe` `v1.0.2` mới nhất 1 lần để có tính năng tự nhận diện đa phiên bản game)*.
 2. Bấm nút **`Kiểm tra bản mới`**.
 3. Nếu có phiên bản mới, chọn **Yes** để launcher tự tải bản cập nhật về, rồi bấm **`Cài bản mới`** để áp dụng.
 

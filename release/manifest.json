@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "zip_url": "https://github.com/nighttrain47/kamitsubaki-viethoa-release/releases/download/v1.0.1/patch_data.zip",
-  "sha256": "3d3ea81a2163c237a22a468d3c9ca97d17eb68fad2a00a9cf60c90e40a84c8f0",
-  "notes": "Bản Việt hóa v1.0.1: Sửa lỗi xưng hô (Haru-Agni, Anemos-Sekai, MC-L, Thủy Tổ...), thống nhất thuật ngữ và câu chữ tự nhiên hơn."
+  "version": "1.0.2",
+  "zip_url": "https://github.com/nighttrain47/kamitsubaki-viethoa-release/releases/download/v1.0.2/patch_data.zip",
+  "sha256": "7bb313d5452d99f2b1d0b74d240eac8f635ef623570d605d507820d700e1fdc3",
+  "notes": "Bản Việt hóa v1.0.2: Hỗ trợ tự nhận diện bản Steam & bản 03/2025 (No-Steam / Crack), khắc phục lỗi sọc chữ màn hình Điều khoản khi cài trên bản 03/2025."
 }
